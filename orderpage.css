@@ -1,0 +1,209 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 200;
+    background-color: white;
+  }
+  nav {
+    display: flex;
+    justify-content: space-between;
+    height: 70px;
+    align-items: center;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.144);
+  }
+  .loginsec {
+    display: flex;
+    gap: 10px;
+  }
+  .language {
+    display: flex;
+  }
+  .btn {
+    border: 2px solid black;
+    width: 90px;
+    font-size: 14px;
+    height: 40px;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  .lanbtn {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    border: none;
+  }
+  .btn-signup {
+    background-color: #e21b70;
+    color: white;
+    border: none;
+  }
+  .btnshop {
+    border: none;
+    width: 70px;
+  }
+  .bi-bag-check {
+    font-size: 20px;
+  }
+  .first{
+    gap: 20px;
+    width: 95vw;
+    margin: auto;
+    display: flex;
+  }
+  .herotext{
+    width: 650px;
+    display: flex;
+    align-items: center;
+   font-size: 25px;
+   font-weight: 600;
+   color:  rgb(51, 51, 51);
+  }
+  .card{
+    width: 305px;
+    height: 235px;
+    position: relative;
+    cursor: pointer;
+  }
+  .card:hover{
+transform: scale(1.05);
+  }
+  .notes {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: white;
+    top: 10px;
+    left: 10px;
+}
+
+.notes :nth-child(1) {
+    background-color: #e21b70;
+    font-size: 12px;
+   width: 150px;
+   border-radius: 10px;
+   padding: 4px 10px;
+   
+}
+.notes :nth-child(2) {
+    background-color: #e21b70;
+    font-size: 12px;
+   width: 70px;
+   border-radius: 10px;
+   padding: 4px 10px;
+}
+.heading{
+    margin-left: 40px;
+    margin-top: 60px;
+    margin-bottom: 30px;
+}
+.container{
+    width: 95vw;
+    margin: 20px auto;
+    padding: 20px 0;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    row-gap: 40px;
+}
+.orderimg img{
+    border-radius: 10px;
+}
+.card h3{
+    font-weight: 800;
+    margin-left: 15px;
+}
+.card p{
+font-size: 13px;
+margin-left: 15px;
+margin-top: 5px;
+}
+.notes2 {
+   
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: white;
+ 
+   
+}
+.notes2 :nth-child(1) {
+    font-size: 16px;
+   width: 270px;
+   border-radius: 10px;
+   padding: 4px 10px;
+   position: absolute;
+   top: 55px;
+   left: 62px;
+   z-index: 150;
+}
+.notes2 :nth-child(2) {
+   background-color: white;
+    font-size: 14px;
+   width: 120px;
+   border-radius: 10px;
+   text-align: center;
+   color: #e21b70;
+   font-weight: 800;
+   padding: 4px 10px;
+   position: absolute;
+   top: 93px;
+    left: 83px;
+   z-index: 150;
+}
+.orderimg2 {
+    position: relative; 
+}
+.orderimg2 img{
+    border-radius: 10px;
+  
+    width: 300px;
+    height: 168.5px;
+    object-fit: cover;
+}
+.orderimg2::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 99%;
+    height: 98%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7));
+    border-radius: 10px; 
+    z-index: 1; 
+    pointer-events: none; 
+}
+
+.countries{
+    width: 90vw;
+    margin: auto;
+  }
+  .countries a{
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    color: black;
+  }
+  .footer{
+    width: 93vw;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    row-gap: 20px;
+  }
+  .footer a{
+    color:  black;
+    text-underline-offset: 4px;
+  }
+  .countries{
+    margin-top: 100px;
+    margin-bottom: 80px;
+  }
+  
